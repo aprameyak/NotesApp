@@ -27,4 +27,4 @@ npm run dev
 
 ## Live Deployment
 
-- **View Here**: [Notes App](https://notesapp.aprameyak.workers.dev/)
+- **View Here**: [Notes App](https://notesapp.aprameyakannan.com/)
