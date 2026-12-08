@@ -1,30 +1,51 @@
-# **Notes App**
+# NotesApp
 
-A simple note-taking app built with React and Vite. Create, view, and delete notes with an optional image. Notes and images are saved in the browser with IndexedDB, so there's no account, no backend, and nothing to pay for.
+A note-taking app that stores everything in the browser.
 
-![React.js Badge](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Vite Badge](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+## Overview
+
+NotesApp lets you create, view and delete notes with an optional image. Notes and images are saved in the browser with IndexedDB, so there is no account and no backend. Notes stay in the browser they were created in and do not sync between devices.
 
 ## Features
 
-- **CRUD Operations**: Create, read, and delete notes. Each note has a name, description, and an optional image.
-- **Image Storage**: Images are stored alongside the note in the browser.
-- **Persistence**: Notes stay after a refresh or restart. They live in the browser they were created in and don't sync between devices.
-- **Responsive Design**: Works on desktop and mobile, in light and dark mode.
+- Create, read and delete notes with a name, description and optional image
+- Images stored with the note in the browser
+- Notes persist across refreshes and restarts
+- Responsive layout in light and dark mode
 
-## Technology Stack
+## Tech Stack
 
-- **Frontend**: React.js, Vite
-- **Storage**: IndexedDB (`src/notes.js`)
-- **Hosting**: Cloudflare (static assets)
+- **Language:** JavaScript
+- **Framework:** React
+- **Database:** IndexedDB
+- **Tools:** Vite, Wrangler (Cloudflare static assets)
 
-## Run it
+## Architecture
 
-```
+A client-only React app. `src/App.jsx` renders the UI and `src/notes.js` wraps IndexedDB for storage.
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js and npm
+
+### Installation
+
+```sh
+git clone https://github.com/aprameyak/NotesApp.git
+cd NotesApp
 npm install
+```
+
+### Usage
+
+```sh
 npm run dev
 ```
 
-## Live Deployment
+Live site: https://notesapp.aprameyakannan.com
 
-- **View Here**: [Notes App](https://notesapp.aprameyakannan.com/)
+## License
+
+MIT. See [LICENSE](LICENSE).
